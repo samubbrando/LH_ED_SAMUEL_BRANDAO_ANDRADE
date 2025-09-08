@@ -1,0 +1,3 @@
+apache-airflow-task-sdk
+pandas
+psycopg2-binary
